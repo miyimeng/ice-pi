@@ -1,0 +1,16 @@
+# 排除一切
+/*
+# 只保留这些
+!/.gitignore
+!/extensions/
+!/themes/
+!/prompts/
+!/skills/
+!/settings.json
+# 排除敏感信息
+auth.json
+sessions/
+npm/
+git/
+bin/
+trust.json

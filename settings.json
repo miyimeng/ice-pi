@@ -1,0 +1,25 @@
+{
+  "lastChangelogVersion": "0.80.3",
+  "theme": "github-dark-default",
+  "defaultProvider": "deepseek",
+  "defaultModel": "deepseek-v4-pro",
+  "defaultThinkingLevel": "xhigh",
+  "packages": [
+    "C:/Users/ice/pi-package",
+    "git:github.com/obra/superpowers",
+    "npm:pi-effort",
+    "npm:pi-subagents"
+  ],
+  "subagents": {
+    "agentOverrides": {
+      "reviewer":        { "model": "deepseek/deepseek-v4-pro" },
+      "worker":          { "model": "deepseek/deepseek-v4-pro" },
+      "scout":           { "model": "deepseek/deepseek-v4-pro" },
+      "planner":         { "model": "zai-coding-cn/glm-5.2" },
+      "oracle":          { "model": "zai-coding-cn/glm-5.2" },
+      "researcher":      { "model": "deepseek/deepseek-v4-pro" },
+      "delegate":        { "model": "deepseek/deepseek-v4-pro" },
+      "context-builder": { "model": "zai-coding-cn/glm-5.2" }
+    }
+  }
+}
